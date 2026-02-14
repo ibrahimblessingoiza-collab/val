@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <style>
+        /* Custom Font Assignments */
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .font-sans { font-family: 'Lato', sans-serif; }
+        .font-marker { font-family: 'Permanent Marker', cursive; }
+
+        /* Smooth Scrolling */
+        html { scroll-behavior: smooth; }
+
+        /* Custom Animations */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .float-anim { animation: float 3s ease-in-out infinite; }
+
+        @keyframes pulse-slow {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .pulse-anim { animation: pulse-slow 3s infinite; }
+        
+        /* Card Hover Effects */
+        .message-card {
+            transition: all 0.3s ease;
+        }
+        .message-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(30, 41, 59, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans selection:bg-blue-200">
+
+    <!-- Hero Section -->
+    <header class="min-h-screen flex flex-col items-center justify-center relative overflow-hidden text-center px-4">
+        <!-- Background decorative blobs (Cooler tones) -->
+        <div class="absolute top-0 left-0 w-64 h-64 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+        <div class="absolute top-0 right-0 w-64 h-64 bg-slate-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+        <div class="absolute -bottom-8 left-20 w-72 h-72 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto bg-white/60 backdrop-blur-sm p-8 rounded-3xl shadow-sm border border-slate-200">
+            <h2 class="font-marker text-2xl md:text-4xl text-slate-500 mb-4 float-anim">Feb 14th</h2>
+            <h1 class="font-serif text-5xl md:text-7xl font-bold text-slate-900 mb-6 leading-tight">
+                Happy Valentine's Day <br>
+                <span class="text-blue-600 text-4xl md:text-6xl block mt-2">To A Real One</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto">
+                Celebrating the guy who actually listens to my drama and still decides to be my friend.
+            </p>
+            <button onclick="document.getElementById('definition').scrollIntoView()" class="bg-slate-800 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-slate-700 transition shadow-lg hover:shadow-slate-500/50 flex items-center gap-2 mx-auto">
+                Why You're The Best
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M16.707 10.293a1 1 0 010 1.414l-6 6a1 1 0 01-1.414 0l-6-6a1 1 0 111.414-1.414L9 14.586V3a1 1 0 012 0v11.586l4.293-4.293a1 1 0 011.414 0z" clip-rule="evenodd" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Definition Section -->
+    <section id="definition" class="py-16 px-4 flex justify-center">
+        <div class="max-w-2xl w-full bg-white p-8 md:p-12 shadow-xl rounded-sm border border-slate-100 relative">
+            <!-- Decorative corners -->
+            <div class="absolute top-4 left-4 w-8 h-8 border-t-4 border-l-4 border-slate-800"></div>
+            <div class="absolute bottom-4 right-4 w-8 h-8 border-b-4 border-r-4 border-slate-800"></div>
+
+            <h2 class="font-serif text-5xl md:text-7xl font-bold text-slate-900 mb-2">the homie</h2>
+            <div class="flex items-baseline gap-3 mb-6 font-serif text-slate-500 text-xl">
+                <span>[hō-mē]</span>
+                <span class="italic font-bold text-blue-600">noun</span>
+                <span>• Universal</span>
+            </div>
+            
+            <hr class="border-slate-200 mb-8">
+
+            <div class="space-y-4 text-lg md:text-xl leading-relaxed font-serif text-slate-700">
+                <p>
+                    1. A guy who supports you when you're down and humble-brags for you when you're up.
+                </p>
+                <p>
+                    2. The person who makes you laugh until your stomach hurts, usually at the worst possible times.
+                </p>
+                <p>
+                    3. Someone who listens to your endless stories without (much) complaint.
+                </p>
+                <p class="font-bold text-blue-600 mt-6 block">
+                    See also: <span class="italic text-slate-800 font-normal">Day one, brother from another mother, legend.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personalized Messages Grid -->
+    <section class="py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-center font-serif text-3xl md:text-5xl mb-12 text-slate-800">Appreciation Post</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1: Laughter -->
+                <div class="message-card bg-white p-8 rounded-2xl shadow-sm border-l-4 border-blue-500">
+                    <div class="text-4xl mb-4">😂</div>
+                    <h3 class="font-bold text-xl mb-3 font-serif">The Comedian</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        Thank you for always knowing exactly how to make me laugh. Life would be way too boring without your jokes.
+                    </p>
+                </div>
+
+                <!-- Card 2: Listening -->
+                <div class="message-card bg-white p-8 rounded-2xl shadow-sm border-l-4 border-blue-500">
+                    <div class="text-4xl mb-4">👂</div>
+                    <h3 class="font-bold text-xl mb-3 font-serif">The Listener</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        I know I talk a lot, but you actually listen. Thanks for letting me vent and supporting me through the chaos.
+                    </p>
+                </div>
+
+                <!-- Card 3: Broke/Value -->
+                <div class="message-card bg-white p-8 rounded-2xl shadow-sm border-l-4 border-blue-500">
+                    <div class="text-4xl mb-4">💎</div>
+                    <h3 class="font-bold text-xl mb-3 font-serif">Priceless</h3>
+                    <p class="text-slate-600 leading-relaxed">
+                        I might be broke right now (hence this website instead of a Rolex), but honestly? Your friendship is worth more than anything I could buy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Note Section -->
+    <section class="py-16 px-4 bg-slate-900 text-white overflow-hidden rounded-3xl mx-4 my-8 relative">
+        <div class="absolute inset-0 opacity-10">
+            <!-- Subtle background pattern -->
+            <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+
+        <div class="max-w-3xl mx-auto text-center relative z-10">
+            <h2 class="font-marker text-3xl md:text-5xl mb-8 text-blue-300">To My Favorite Guy Friend</h2>
+            
+            <div class="bg-white/10 backdrop-blur-md p-8 rounded-xl border border-white/20">
+                <p class="text-lg md:text-xl leading-relaxed font-serif italic">
+                    "Friendship is born at that moment when one person says to another, 'What! You too? I thought I was the only one.'"
+                </p>
+                <p class="mt-4 text-sm uppercase tracking-widest opacity-70">- C.S. Lewis</p>
+            </div>
+
+            <p class="mt-10 text-lg text-slate-300">
+                Thanks for being you. Happy Valentine's Day!
+            </p>
+
+            <button id="confettiBtn" class="mt-8 bg-blue-600 text-white hover:bg-blue-500 px-10 py-4 rounded-full font-bold transition shadow-lg transform hover:scale-105 active:scale-95 flex items-center gap-2 mx-auto">
+                <span>Send Brofist 👊</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-slate-400 text-sm">
+        <p>Made because you're awesome.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script>
+        // Confetti Logic
+        const btn = document.getElementById('confettiBtn');
+        
+        function safeConfetti(options) {
+            if (typeof confetti === 'function') {
+                confetti(options);
+            } else {
+                console.warn('Confetti library not loaded or error initializing');
+            }
+        }
+
+        btn.addEventListener('click', () => {
+            // Blue and White confetti for the boys
+            const colors = ['#2563eb', '#60a5fa', '#ffffff', '#1e293b'];
+
+            safeConfetti({
+                particleCount: 150,
+                spread: 70,
+                origin: { y: 0.6 },
+                colors: colors
+            });
+
+            var duration = 3 * 1000;
+            var end = Date.now() + duration;
+
+            (function frame() {
+                safeConfetti({
+                    particleCount: 5,
+                    angle: 60,
+                    spread: 55,
+                    origin: { x: 0 },
+                    colors: colors
+                });
+                safeConfetti({
+                    particleCount: 5,
+                    angle: 120,
+                    spread: 55,
+                    origin: { x: 1 },
+                    colors: colors
+                });
+
+                if (Date.now() < end) {
+                    requestAnimationFrame(frame);
+                }
+            }());
+        });
+
+        // Small burst on load
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                safeConfetti({
+                    particleCount: 50,
+                    spread: 60,
+                    origin: { y: 0.8 },
+                    colors: ['#2563eb', '#93c5fd']
+                });
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
